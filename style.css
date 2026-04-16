@@ -1,0 +1,12 @@
+* {
+  cursor: none !important;
+}
+
+.cursor {
+  width: 20px;
+  height: 20px;
+  background-color: blueviolet;
+  position: absolute;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+}
